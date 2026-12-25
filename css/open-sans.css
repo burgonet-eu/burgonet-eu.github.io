@@ -1,0 +1,7 @@
+/* Not loaded from another site. License: ../fonts/open-sans-license.txt */
+@font-face {
+    font-family: "Open Sans";
+    font-weight: 300 800;
+    font-display: swap;
+    src: url("../fonts/open-sans.woff2") format("woff2");
+}
