@@ -2330,3 +2330,8 @@ blockquote {
 
 
 
+
+/* The width and height of the images only give their proportions */
+img[height] {
+    height: auto;
+}
